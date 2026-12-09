@@ -1,0 +1,24 @@
+//package org.firstinspires.ftc.teamcode;
+//
+//import org.firstinspires.ftc.teamcode.mechanisms.Drivetrain;
+//import org.firstinspires.ftc.teamcode.mechanisms.Intake;
+//import org.firstinspires.ftc.teamcode.mechanisms.PollenShooter;
+//
+//import java.util.Set;
+//
+//import dev.nextftc.robot.Mechanism;
+//import dev.nextftc.robot.NextRobot;
+//
+//public class RobotCentricRobot implements NextRobot {
+//    public Drivetrain drivetrain = new Drivetrain();
+//    public Intake intake = new Intake();
+//
+//    public PollenShooter pollenShooter = new PollenShooter();
+//
+//    @Override
+//    public Set<Mechanism> getMechanisms() {
+//        return Set.of(drivetrain, intake, pollenShooter);
+//    }
+//
+//
+//}
