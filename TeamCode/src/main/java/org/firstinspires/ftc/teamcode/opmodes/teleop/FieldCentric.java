@@ -41,4 +41,10 @@ public class FieldCentric extends NextOpMode {
         telemetry.addData("Heading", robot.drivetrain.headingDeg());
         telemetry.update();
     }
+
+    @Override
+    public void end(){
+        robot.drivetrain.stopDrive();
+    }
+
 }

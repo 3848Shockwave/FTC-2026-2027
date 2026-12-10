@@ -90,4 +90,8 @@ public class FieldCentricDriveTrain implements Mechanism {
     }
 
     public double headingDeg() { return Math.toDegrees(follower.pose().heading()); }
+
+    public void stopDrive() {
+        follower = null;   // periodic() stops calling update()
+    }
 }

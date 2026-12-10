@@ -12,13 +12,14 @@ import dev.nextftc.robot.NextRobot;
 
 public class FieldCentricRobot implements NextRobot {
     public FieldCentricDriveTrain drivetrain = new FieldCentricDriveTrain();
+    public Drivetrain robotCentricDrivetrain = new Drivetrain(); //backup
     public Intake intake = new Intake();
 
     public PollenShooter pollenShooter = new PollenShooter();
 
     @Override
     public Set<Mechanism> getMechanisms() {
-        return Set.of(drivetrain, intake, pollenShooter);
+        return Set.of(drivetrain, robotCentricDrivetrain, intake, pollenShooter);
     }
 
 
