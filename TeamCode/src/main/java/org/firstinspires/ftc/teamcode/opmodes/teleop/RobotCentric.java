@@ -1,6 +1,6 @@
 package org.firstinspires.ftc.teamcode.opmodes.teleop;
 
-import org.firstinspires.ftc.teamcode.FieldCentricRobot;
+import org.firstinspires.ftc.teamcode.Robot;
 
 import dev.nextftc.robot.opmode.NextOpMode;
 import dev.nextftc.robot.opmode.NextTeleop;
@@ -9,11 +9,11 @@ import dev.nextftc.robot.triggers.CommandGamepad;
 @NextTeleop(name = "LM 1 RobotCentric", group = "TeleOp")
 public class RobotCentric extends NextOpMode {
 
-    private final FieldCentricRobot robot;
+    private final Robot robot;
     CommandGamepad driver = new CommandGamepad(gamepad1);
 
 
-    public RobotCentric(FieldCentricRobot robot) {
+    public RobotCentric(Robot robot) {
         super(robot);
         this.robot = robot;
         driver.leftTrigger().isOver(0.5).onTrue(robot.intake.start());
