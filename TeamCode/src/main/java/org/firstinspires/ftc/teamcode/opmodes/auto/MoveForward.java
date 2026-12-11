@@ -17,6 +17,7 @@ public class MoveForward extends NextOpMode {
 
     @Override
     public void start() {
+        robot.drivetrain.stopDrive();
         robot.robotCentricDrivetrain.moveForward(750, 0.5).schedule();
     }
 }

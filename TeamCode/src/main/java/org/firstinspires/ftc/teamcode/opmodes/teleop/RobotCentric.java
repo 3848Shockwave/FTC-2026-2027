@@ -27,8 +27,11 @@ public class RobotCentric extends NextOpMode {
         driver.rightTrigger().isOver(0.5).onTrue(robot.pollenShooter.start());
         driver.rightTrigger().isOver(0.5).onFalse(robot.pollenShooter.stop());
 
-        driver.cross().onTrue(robot.pollenShooter.armUp(0.75));
-        driver.square().onTrue(robot.pollenShooter.armDown(0.65));
+        driver.cross().onTrue(robot.pollenShooter.armUp());
+        driver.square().onTrue(robot.pollenShooter.armDown());
+
+        driver.circle().onTrue(robot.pollenShooter.shootSingleBall());
+
     }
 
     @Override

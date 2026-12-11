@@ -26,20 +26,22 @@ public class FieldCentric extends NextOpMode {
         driver.rightTrigger().isOver(0.5).onTrue(robot.pollenShooter.start());
         driver.rightTrigger().isOver(0.5).onFalse(robot.pollenShooter.stop());
 
-        driver.cross().onTrue(robot.pollenShooter.armUp(0.75));
-        driver.square().onTrue(robot.pollenShooter.armDown(0.65));
+        //TUNE THESE FOR MANUAL ARM UP/DOWN
+        driver.cross().onTrue(robot.pollenShooter.armUp());
+        driver.square().onTrue(robot.pollenShooter.armDown());
         driver.dpadDown().onTrue(robot.drivetrain.resetHeading());
+
+        driver.circle().onTrue(robot.pollenShooter.shootSingleBall());
     }
 
     @Override
     public void start() {
-        robot.drivetrain.startDrive(gamepad1, hardwareMap);
+        robot.drivetrain.startDrive(gamepad1);
     }
 
     @Override
     public void periodic(){
         telemetry.addData("Heading", robot.drivetrain.headingDeg());
-        telemetry.update();
     }
 
     @Override
