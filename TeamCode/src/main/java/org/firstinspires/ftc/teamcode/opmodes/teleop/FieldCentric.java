@@ -17,8 +17,6 @@ public class FieldCentric extends NextOpMode {
         this.robot = robot;
         driver.leftTrigger().isOver(0.5).onTrue(robot.intake.start());
         driver.leftTrigger().isOver(0.5).onFalse(robot.intake.stop());
-//        driver.leftBumper().onTrue(robot.pollenShooter.startVel(900));
-//        driver.leftBumper().onFalse(robot.pollenShooter.stop());
 
 //        driver.circle().onTrue(robot.intake.start());
 //        driver.circle().onFalse(robot.intake.stop());
@@ -32,6 +30,8 @@ public class FieldCentric extends NextOpMode {
         driver.dpadDown().onTrue(robot.drivetrain.resetHeading());
 
         driver.circle().onTrue(robot.pollenShooter.shootSingleBall());
+
+        driver.rightBumper().toggleOnTrue(robot.pollenShooter.startVel());
     }
 
     @Override
